@@ -1,0 +1,41 @@
+body{
+font-size: 150%;
+color:#FFE100; 
+font-family:arial, sans-serif;
+}
+
+
+#section{
+
+	margin-left:200px;
+	margin-right:200px;
+	padding:40px;
+	background-color:black;
+	height: 100%;
+}
+#return{
+	background-color:black;
+	font-size:;
+}
+#form{
+	padding-top:200px;
+	padding-right:50px;
+	padding-bottom:50px;
+	text-align:center;
+}
+#write{
+	padding:100px;
+	text-align:center;
+	float:center;	
+}
+h2{
+	text-decoration:underline;
+}
+a:link{
+	color:#FFE100;
+}
+a:visited {
+  color: #FFE100;
+#name{
+	
+}

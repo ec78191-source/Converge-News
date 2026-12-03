@@ -26,6 +26,10 @@ nav ul li a:hover{
 	color:black;
 }
 
+.align{
+	padding-right:2px;
+	margin:2px;
+}
 
 h2{
 color:gray;
@@ -34,12 +38,12 @@ float:center}
 
 
 .deed{
-	float:center;
 	text-align:center;
-	padding-right:20px;
-	padding-right:20px;
+	padding-right:50px;	
+	padding-left:50px;
 	margin:20px;
 	 padding-bottom: 23px;
 	 line-height: 1.5;
-	 
 
+}
+td{padding:10px;}	 

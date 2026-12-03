@@ -6,15 +6,13 @@ font-family: arial, sans-serif;
 
 }
 
-title{
-	font-style:bold;
-}
 
-nav{
+nav {
 width: 17%;
 height: 100%;
 background-color: black;
 float:left;
+
 }
 
 nav ul li a{
@@ -25,12 +23,21 @@ nav ul li a{
 	list-style-type:none;	
 	float:left;
 }
-
 nav ul li a:hover{
 	background-color:#FFE100;
 	color:black;
 }
 
+
+
+title{
+	font-style:bold;
+}
+
+}
+h1{
+	margin-top:50px;
+}
 
 h3{
 	background-color:#FFE100;
@@ -52,11 +59,6 @@ font size: 150%;
 	background-color: black;
 }	
 
-#b{			
-	margin-left:400px;
-	width:;	
-}
-
 
 
 a:link{	
@@ -73,6 +75,9 @@ color:black;
 }
 
 #g1{
-	float:right;
-	margin-right: 130px;
+	margin-left:10%;
+	padding-left:10%;
+}
+#j1{
+	padding-left:230px;
 }
